@@ -1,0 +1,39 @@
+[font]
+normal = { family = "GeistMono Nerd Font", style = "Regular" }
+size = 14.0
+
+[window]
+decorations = "full"
+startup_mode = "Maximized"
+
+[colors.primary]
+background = "#1c1c1e"
+foreground = "#f5f5f7"
+
+[colors.cursor]
+text = "#1c1c1e"
+cursor = "#f5f5f7"
+
+[colors.selection]
+text = "#ffffff"
+background = "#3a3a3c"
+
+[colors.normal]
+black   = "#1c1c1e"
+red     = "#ff453a"
+green   = "#32d74b"
+yellow  = "#ffd60a"
+blue    = "#0a84ff"
+magenta = "#bf5af2"
+cyan    = "#64d2ff"
+white   = "#f5f5f7"
+
+[colors.bright]
+black   = "#48484a"
+red     = "#ff6961"
+green   = "#30d158"
+yellow  = "#ffd426"
+blue    = "#409cff"
+magenta = "#da8fff"
+cyan    = "#70d7ff"
+white   = "#ffffff"
